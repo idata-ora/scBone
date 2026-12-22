@@ -1,0 +1,40 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+
+# Local data, weights and generated results
+/data/
+/results/
+/logs/
+/lightning_logs/
+*.h5ad
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pickle
+events.out.tfevents.*
+
+# Credentials and machine-specific files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
