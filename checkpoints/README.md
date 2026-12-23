@@ -1,3 +1,3 @@
 ## Model checkpoints
 
-Please download [model checkpoints](https://pan.baidu.com/s/1_lm_d7Lz1N6ImKyTrrZyDQ?pwd=f84t) (access code: `f84t`) into `checkpoints/`.
+Please download [model checkpoints](https://drive.google.com/drive/folders/1D9XeRa5SWH6zZtnXd00Qy7D4qaUiOImo?usp=drive_link) into `checkpoints/`.
