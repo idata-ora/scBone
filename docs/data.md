@@ -1,4 +1,4 @@
-# Input contracts
+# Inputs
 
 ## Expression and gene order
 
