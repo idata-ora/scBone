@@ -10,4 +10,4 @@ cover the canonical genes. Original paper configuration:
 | gene_v2 | 1536 | genept_ada_v2.parquet |
 | gene_protein_v3 | 3072 | genept_protein_v3.parquet |
 
-Please download [gene embeddings](https://pan.baidu.com/s/1NxYW3vtMBJNH8Ksedqi2Tw?pwd=sip6) (access code: `sip6`) into `gene_embedding/`.
+Please download [gene embeddings](https://drive.google.com/drive/folders/1dPP7RPHrR7WyVFc9N7FFdjPkz4xsoS7u?usp=sharing) into `gene_embedding/`.
