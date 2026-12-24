@@ -20,6 +20,22 @@ python -m pip install -e .
 - Representation extraction requires a compatible checkpoint, its architecture configuration and the original gene order.
 - See [data formats](docs/data.md), [gene priors](gene_embedding/README.md) and [weights](checkpoints/README.md) for details.
 
+## Pretraining
+
+Set your input paths in `script/pretrain.yaml`:
+
+```yaml
+data:
+  path:
+    - "../data/bone_disease"
+    - "../data/normal_bone"
+```
+
+```bash
+python pretrain.py --config script/pretrain.yaml
+```
+
+
 ## Extract representations
 
 For `.h5ad` expression already on the training scale:
