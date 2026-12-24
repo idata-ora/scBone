@@ -39,7 +39,7 @@ scbone-extract --checkpoint checkpoints/scBone_clean.pt \
 `static` does not require `--data`. Raw counts require an explicit
 `--normalization library_log1p`; do not normalize log-transformed values again.
 
-## Pretraining
+<!-- ## Pretraining
 
 Set your input paths in `script/pretrain.yaml`:
 
@@ -52,7 +52,7 @@ data:
 
 ```bash
 python pretrain.py --config script/pretrain.yaml
-```
+``` -->
 
 
 ## Cell type classification
